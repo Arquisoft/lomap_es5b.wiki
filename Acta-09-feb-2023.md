@@ -5,9 +5,9 @@
 * Pan Wang, Chen Xin
 
 ## Tasks done
+Done the installation of GithubPages for visualize the documentation to be done in the furture.
+We have created the kanban where we can reflect the task we have to do during the whole project.
 
-Se ha realizado la instalación de gh-pages para poder visualizar la documentación que se realizara en un futuro próximo.
-Creacion de kanban en el github proyect y repartido los apartados para rellenar.
 
 
 ## Checking the previous tasks
@@ -24,7 +24,8 @@ Make a final decision about the technologies to begin with the development of th
 
 ## Agreements/decisions taken
 Documentation will be done in english.
-Group members will bring their assigned tasks for the next week
+Group members will bring their assigned tasks for the next week.
+This weekend a desision about tecnologies is going to be taken.
 
 
 
