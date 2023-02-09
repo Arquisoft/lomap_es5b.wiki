@@ -14,8 +14,6 @@ We have created the kanban where we can reflect the task we have to do during th
 Proyect documentation has been reviewed.
 
 ## Actions to be taken
-Next week we`ll take 
-
 For next week we will bring implemented the first sections of the documentation (up to 1.3 at least).
 Be informed and documented about the recommended tecnologies (React, Node, Solid, MongoDB or another data bases)
 Make a final decision about the technologies to begin with the development of the project.
