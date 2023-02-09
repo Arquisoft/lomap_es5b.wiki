@@ -11,7 +11,7 @@ We have created the kanban where we can reflect the task we have to do during th
 
 
 ## Checking the previous tasks 📝
-Proyect documentation has been reviewed.
+Project documentation has been reviewed.
 
 ## Actions to be taken 🚀
 1. For next week we will bring implemented the first sections of the documentation (up to 1.3 at least).
