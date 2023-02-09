@@ -1,9 +1,9 @@
 
-ACTA REUNION
+# ACTA REUNION
 
-02/02/2023
+## 02/02/2023
 
-Asistentes:
+## Asistentes:
 * Alonso Fernández, Daniel Alberto
 * Buenaga Gutiérrez, Sergio 
 * Urones Clavera, Pablo
