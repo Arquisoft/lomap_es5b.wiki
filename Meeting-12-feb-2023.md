@@ -3,16 +3,17 @@
 * Buenaga Gutiérrez, Sergio
 * Urones Clavera, Pablo
 * Pan Wang, Chen Xin
-* 
+* Alonso Fernández, Daniel Alberto
+
 
 ## Tasks done ✅
-Done the installation of GithubPages for visualize the documentation to be done in the furture.
-We have created the kanban where we can reflect the task we have to do during the whole project.
+We have distribuited the tasks to be done before the next class and updated our project´s kanban. Moreover, we have discussed about the planification debating who is gonna be in charge to do fronted or backend.
+We have taken a good decision because we all agree.
 
 
 
 ## Checking the previous tasks 📝
-Project documentation has been reviewed.
+Project documentation has been reviewed and we all searched about the technologies we are going to use.
 
 ## Actions to be taken 🚀
 1. For next week we will bring implemented the first sections of the documentation (up to 1.3 at least).
@@ -22,9 +23,9 @@ Project documentation has been reviewed.
 
 
 ## Agreements/decisions taken 🤝
-1. Documentation will be done in english.
 1. Group members will bring their assigned tasks for the next week.
-1. This weekend a desision about tecnologies is going to be taken.
+
+
 
 
 
