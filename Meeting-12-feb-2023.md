@@ -26,6 +26,9 @@ Project documentation has been reviewed and we all searched about the technologi
 1. Group members will bring their assigned tasks for the next week.
 
 
+## Extra information 
+This meeting was done via the application Discord.
+
 
 
 
