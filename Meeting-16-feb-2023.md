@@ -3,7 +3,8 @@
 * Urones Clavera, Pablo
 * Alonso Fernández, Daniel Alberto
 # Tasks done ✅
-Se ha discutido a cerda de React, visto algunos ejemplos de proyectos que utilizan esta tecnología. Se ha hablado también sobre SOLID y la importancia de la utilización de los PODS para los usuarios (para acceder a los pods puede ser en local o mediante agentes externos que guarden nuestros datos como Inrupt). Se ha realizado una vista provisional de la UI y una bdd relacional (son PROVISIONALES en las futuras reuniones se decidirá al respecto).
+Has been discussed about React, seen more example projects that use this technology. It has also spoken about SOLID and the magnitude of using PODs for users (to access the PODs it can be local or through external agents that save our data as Inrupt).
+A provisional view of the UI and relational database have been made (they are provisional, in future meetings we will decide about it).
 # Checking the previous tasks 📝
 Hubo un problema a la hora de desplegar la documentación en la que no se visualizaba a un compañero. Se ha fixeado este problema.
 We have done all assigned tasks.
