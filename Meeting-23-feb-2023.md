@@ -4,11 +4,13 @@ Pan Wang, Chen Xin
 Urones Clavera, Pablo
 
 Tasks done ✅
-
+A rework of the database model and uploaded the fulldocumentation to master branch.
 
 Checking the previous tasks 📝
-Documentation was partially done (we had some issues with pull requests).
+We dont made a meeting during last week, we will talk about this.
+Documentation was partially done (we had some issues with pull requests and some points weren´t added 5.BuildingBlockView).
 
 Actions to be taken 🚀
+Search for a database in cloud.
 
 Agreements/decisions taken 🤝
