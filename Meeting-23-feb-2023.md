@@ -1,7 +1,7 @@
 # Assistants 👥
-Buenaga Gutiérrez, Sergio
-Pan Wang, Chen Xin
-Urones Clavera, Pablo
+* Buenaga Gutiérrez, Sergio
+* Pan Wang, Chen Xin
+* Urones Clavera, Pablo
 
 # Tasks done ✅
 A rework of the database model and uploaded the fulldocumentation to master branch.
@@ -14,3 +14,4 @@ Documentation was partially done (we had some issues with pull requests and some
 Search for a database in cloud.
 
 # Agreements/decisions taken 🤝
+We will do a meeting where we can correct the mistakes made in the documentation. Finally decide about wich tecnologies will take for the PODs, the Mongo database and APIs we will use.
