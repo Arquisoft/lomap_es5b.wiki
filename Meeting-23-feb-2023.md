@@ -11,7 +11,7 @@ We dont made a meeting during last week, we will talk about this.
 Documentation was partially done (we had some issues with pull requests and some points weren´t added 5.BuildingBlockView).
 
 # Actions to be taken 🚀
-Search for a database in cloud.
+Search for a database in cloud. Finally decide about wich tecnologies will take for the PODs, the Mongo database and APIs we will use.
 
 # Agreements/decisions taken 🤝
-We will do a meeting where we can correct the mistakes made in the documentation. Finally decide about wich tecnologies will take for the PODs, the Mongo database and APIs we will use.
+We will do a meeting where we can correct the mistakes made in the documentation and do "Actions to be taken".
