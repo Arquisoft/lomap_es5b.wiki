@@ -5,19 +5,9 @@
 * Urones Clavera, Pablo
 * Pan Wang, Chen Xin
 
-## Tasks done ✅
-
-
-
-
-## Checking the previous tasks 📝
-
-
-## Actions to be taken 🚀
-
 
 ## Agreements/decisions taken 🤝
-
+Disolucion completa del proyecto y los integrantes seran traspasados a otros grupos.
 
 
 
